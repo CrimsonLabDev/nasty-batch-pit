@@ -4,5 +4,8 @@ tqdm>=4.65.0
 
 # System requirements (not pip):
 # - ffmpeg (with libx265) for video compression/trim/resize/mute
-#   sudo apt install ffmpeg
+#   Windows: install ffmpeg and add it to PATH
+#   macOS: brew install ffmpeg
+#   Debian/Ubuntu: sudo apt install ffmpeg
+#   Fedora: sudo dnf install ffmpeg
 # Verify: ffmpeg -encoders | grep libx265

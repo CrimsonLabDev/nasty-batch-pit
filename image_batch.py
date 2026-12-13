@@ -39,6 +39,18 @@ except ImportError:
     sys.exit(1)
 
 
+def ffmpeg_install_hint() -> str:
+    """Tell the user how to get ffmpeg on this operating system."""
+    if sys.platform == "win32":
+        return "Install ffmpeg, add it to PATH, and reopen the terminal."
+    if sys.platform == "darwin":
+        return "Install ffmpeg with `brew install ffmpeg`, or add the binary to PATH."
+    return (
+        "Install ffmpeg and add it to PATH. "
+        "Debian/Ubuntu: sudo apt install ffmpeg. Fedora: sudo dnf install ffmpeg."
+    )
+
+
 # Supported formats - images + videos
 # .jfif = JPEG File Interchange Format (same codec family as .jpg/.jpeg)
 JPEG_EXTS = {".jpg", ".jpeg", ".jfif"}
@@ -468,7 +480,7 @@ def compress_video(
 ) -> Tuple[int, int]:
     """Compress videos to H.265 MP4 using ffmpeg (CRF + preset for quality/speed balance)."""
     if not ffmpeg_available():
-        _emit("ERROR: ffmpeg not found. Install with: sudo apt install ffmpeg", log_func)
+        _emit("ERROR: ffmpeg not found. " + ffmpeg_install_hint(), log_func)
         return 0, 1
 
     input_dir = Path(input_path).resolve()

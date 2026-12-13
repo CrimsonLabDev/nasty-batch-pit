@@ -917,8 +917,10 @@ class ImageBatchGUI:
 def run_gui():
     if not _ensure_tk():
         print("ERROR: Tkinter is not available in this Python installation.")
-        print("On Ubuntu/Debian: sudo apt install python3-tk")
-        print("On Fedora: sudo dnf install python3-tkinter")
+        print("Windows: reinstall Python and enable tcl/tk.")
+        print("macOS: install a Python build that includes Tk.")
+        print("Debian/Ubuntu: sudo apt install python3-tk")
+        print("Fedora: sudo dnf install python3-tkinter")
         print("Then re-run: python image_batch_gui.py or python image_batch.py --gui")
         return
 

@@ -57,8 +57,11 @@ git clone https://github.com/CrimsonLabDev/nasty-batch-pit.git
 cd nasty-batch-pit
 pip install -r requirements.txt
 # or: pip install Pillow tqdm
-chmod +x image_batch.py
 ```
+
+On Windows, `py -3 -m pip install -r requirements.txt` is the same step. `chmod` is not required there.
+
+ffmpeg has to be on `PATH` for video work. Windows: install ffmpeg and reopen the terminal. macOS: `brew install ffmpeg`. Debian/Ubuntu: `sudo apt install ffmpeg`. Fedora: `sudo dnf install ffmpeg`. Tk is part of the Python install on Windows and macOS. Debian/Ubuntu also needs `sudo apt install python3-tk`. Fedora needs `sudo dnf install python3-tkinter`.
 
 > **Rename note:** GitHub redirects `ExtremelyLewdSaints/Image-Batch-Processor` and `ExtremelyLewdSaints/nasty-batch-pit` → `CrimsonLabDev/nasty-batch-pit`.
 
