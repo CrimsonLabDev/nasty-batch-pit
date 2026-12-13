@@ -10,6 +10,10 @@ Complete, production-grade **CLI + GUI** for batch processing **images and video
 |:-------:|:-------------:|
 | ![Main UI](docs/screenshots/01-main-ui.png) | ![Options and log](docs/screenshots/02-options-log.png) |
 
+On Windows 11:
+
+![Nasty Batch Pit on Windows](docs/screenshots/03-windows.png)
+
 ---
 
 **⚠️⚠️⚠️ IMPORTANT WARNINGS (READ THIS FIRST) ⚠️⚠️⚠️**
