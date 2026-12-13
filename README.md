@@ -53,14 +53,14 @@ A single bad file never aborts the whole run. Partial output files are cleaned u
 ## Installation
 
 ```bash
-git clone https://github.com/ExtremelyLewdSaints/nasty-batch-pit.git
+git clone https://github.com/CrimsonLabDev/nasty-batch-pit.git
 cd nasty-batch-pit
 pip install -r requirements.txt
 # or: pip install Pillow tqdm
 chmod +x image_batch.py
 ```
 
-> **Rename note:** GitHub redirects `ExtremelyLewdSaints/Image-Batch-Processor` and `ExtremelyLewdSaints/nasty-batch-pit` → `ExtremelyLewdSaints/nasty-batch-pit`.
+> **Rename note:** GitHub redirects `ExtremelyLewdSaints/Image-Batch-Processor` and `ExtremelyLewdSaints/nasty-batch-pit` → `CrimsonLabDev/nasty-batch-pit`.
 
 ---
 
@@ -342,4 +342,4 @@ See `requirements.txt`.
 
 MIT — see [LICENSE](LICENSE).
 
-Copyright (c) 2026 ExtremelyLewdSaints with assistance from Grok (xAI).
+Copyright (c) 2026 CrimsonLabDev with assistance from Grok (xSI).
