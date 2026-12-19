@@ -115,6 +115,14 @@ class ImageBatchGUI:
 
         self._build_ui()
         self._poll_log_queue()
+        from update_notice import attach_tk_banner
+
+        attach_tk_banner(
+            self.root,
+            version="1.0.0",
+            repo="CrimsonLabDev/nasty-batch-pit",
+            slug="nasty-batch-pit",
+        )
 
     def _set_window_icon(self):
         if not ICON_PATH.is_file():
