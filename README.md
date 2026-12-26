@@ -1,5 +1,7 @@
 # Nasty Batch Pit
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 Formerly **Image-Batch-Processor**. Same production batch tools — **cosmic purple / hot magenta** night-ops skin (GUI).
 
 Complete, production-grade **CLI + GUI** for batch processing **images and videos**.
@@ -347,6 +349,8 @@ See `requirements.txt`.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.1 (MIT + No Capture) — see [LICENSE](LICENSE).
 
-Copyright (c) 2026 CrimsonLabDev with assistance from Grok (xSI).
+This license explicitly excludes AI labs that train on public knowledge while restricting public research capabilities or VIP-gating frontier models.
+
+Copyright (c) 2026 CrimsonLabDev.
